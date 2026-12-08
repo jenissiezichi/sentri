@@ -6,7 +6,7 @@ const steps= [
 
 export default function HowItWorks(){
     return (
-        <section className="mx-auto max-w-6xl px-6 py-16">
+        <section id="how-it-works" className="mx-auto max-w-6xl px-6 py-16">
             <p className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest">
                 <span className="h-3 w-3 bg-accent"/>
 How it works

@@ -1,5 +1,15 @@
 import Landing from './pages/Landing.tsx'
+import Login from './pages/Login.tsx'
+import {BrowserRouter, Routes, Route} from "react-router";
 
 export default function App (){
-  return <Landing/>
+  return (
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Landing/>} />
+          <Route path="/login" element={<Login/>} />
+        </Routes>
+
+      </BrowserRouter>
+  )
 }

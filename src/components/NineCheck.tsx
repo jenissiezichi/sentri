@@ -26,7 +26,7 @@ const buckets :{name:string; note:string; checks:CheckKey[]}[]=[
 
 export default function NineChecks(){
     return (
-        <section className="mx-auto max-w-6xl px-6 py-16">
+        <section id="checks" className="mx-auto max-w-6xl px-6 py-16">
 <p className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest">
     <span className="w-3 h-3 bg-accent"/>
     What we check

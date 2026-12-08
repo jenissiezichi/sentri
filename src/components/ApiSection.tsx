@@ -1,6 +1,6 @@
 export default function ApiSection(){
     return(
-        <section className="mx-auto max-w-6xl px-6 py-8">
+        <section id="api" className="mx-auto max-w-6xl px-6 py-8">
             <div className="grid items-center gap-10 border-2 border-ink bg-ink p-8 text-paper shadow-hard md:grid-cols-2
             md:p-12">
                 <div>

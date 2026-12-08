@@ -1,7 +1,7 @@
 import{Mail , ShieldAlert} from 'lucide-react'
 export default function MeetPurge(){
 return(
-    <section className="mx-auto max-w-6xl px-6 py-8">
+    <section id="purge" className="mx-auto max-w-6xl px-6 py-8">
         <div className="grid items-center gap-10 border-2 border-ink bg-paper-dark p-8 shadow-hard
          md:grid-cols-2 md:p-12">
 <div>

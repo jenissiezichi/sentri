@@ -7,6 +7,7 @@ import MeetPurge from "../components/MeetPurge.tsx"
 import NineChecks from "../components/NineCheck.tsx"
 import Reveal from "../components/Reveal.tsx";
 import Ticker from "../components/Ticker.tsx"
+import Footer from "../components/footer.tsx"
 
 export default function Landing() {
 
@@ -20,7 +21,7 @@ export default function Landing() {
        <Reveal>   <Cards/></Reveal>
          <Reveal>  <ApiSection/></Reveal>
        <Reveal>   <NineChecks/></Reveal>
-
+<Footer/>
         </div>
     )
 }
