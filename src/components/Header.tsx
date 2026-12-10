@@ -1,5 +1,6 @@
 import{useState} from 'react'
 import {Menu, X} from "lucide-react"
+import {Link} from "react-router"
 const links = [
     {label: "How it works", href:"#how-it-works"}, {label:"Checks", href: "#checks"},
     {label:"Purge", href:"#purge"}, {label:"For banks", href:"#api"}
@@ -23,10 +24,12 @@ export default function Header() {
 
             <div className="flex items-center gap-3">
 
-                <button
-                    className="border-2 border-ink bg-accent px-5 py-2 font-bold text-white shadow-hard transition hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-hard-sm hidden md:block">
-                    Get started
-                </button>
+               <Link to="/login">
+                   <button
+                       className="border-2 border-ink bg-accent px-5 py-2 font-bold text-white shadow-hard transition hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-hard-sm hidden md:block">
+                       Get started
+                   </button>
+               </Link>
                 <button
                     onClick={() => setOpen(!open)}
                     aria-label="Toggle menu"
@@ -50,10 +53,12 @@ export default function Header() {
                             {link.label}
                         </a>
                     ))}
-                    <button
-                        className="border-2 border-ink bg-accent px-5 py-2 font-bold text-white shadow-hard transition hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-hard-sm">
-                        Get started
-                    </button>
+                    <Link to="/login">
+                        <button
+                            className="border-2 border-ink bg-accent px-5 py-2 font-bold text-white shadow-hard transition hover:translate-x-[3px] hover:translate-y-[3px] hover:shadow-hard-sm">
+                            Get started
+                        </button>
+                    </Link>
                 </nav>
             )}
         </header>
